@@ -73,17 +73,6 @@ I'm not trying to "generate and ship" blindly. I'm learning how to use AI the ri
 
 ---
 
----|---|---|
-| **[UniNotifier](https://github.com/Humam-Taibeh/UniNotifier)** | Watches my university's Moodle from my own PC and sends new files, deadlines and grades to a private Slack app or Telegram bot. No server; credentials stay local. | Python · Playwright · Slack / Telegram |
-| **[Pulse](https://github.com/Humam-Taibeh/Pulse)** | Beta Windows toolkit for app installs, tweaks and maintenance, with restore points and a dry-run mode. Its CI runs 1,776 pytest and 442 Pester tests. | PowerShell · Python · PySide6 |
-| **[GreenDrive](https://github.com/Humam-Taibeh/GreenDrive)** | Hackathon project by a team of three (Google Antigravity Hackathon). Compares driving routes in Amman by time, fuel, cost and CO₂, including elevation, with an optional AI briefing. [Live demo](https://greendrive-5574e.web.app) | React · TypeScript · Firebase · OpenStreetMap |
-| **[Rise](https://github.com/Humam-Taibeh/Rise)** | Task and daily-streak app with accounts, analytics and per-user Firestore security rules. [Live app](https://rise-pied-theta.vercel.app/) | React · Vite · Firebase |
-| **DevCore** *(private)* | Self-paced Backend & AI Engineering program in Arabic: 21 modules, exams, an offline PWA, and synced progress protected by row-level security. | Vanilla JS · Vite · Supabase · Vitest · Playwright |
-
-Each repository has its own README with the full details.
-
----
-
 ## Skills
 
 * **AI-assisted development:** AI coding tools in VS Code, prompt engineering *(actively learning)*, writing specifications, testing and iterating on AI-generated code
