@@ -63,21 +63,21 @@ Each repository has its own README with screenshots and full details.
 
 ## About Me
 
-I'm a third-year **B.Sc. Artificial Intelligence** student at **Al-Zaytoonah University of Jordan** (Class of 2028), based in Amman. I build complete, working software, mostly tools I actually use myself, taking each one from an idea to something people can install and run. I'm looking for a technical internship where I can keep learning.
+I'm a third-year AI student at Al-Zaytoonah University of Jordan, based in Amman.
 
-### How I work (full transparency)
+I like building things I can actually use. I build them with AI coding tools, which write almost all of the code. I decide what to build and how it should work, then test and fix until it does.
 
-**AI coding tools write almost all of the code in my projects**, and I say so openly. My part is everything around it: deciding what to build, defining the architecture, data contracts and safety constraints, writing the specifications and prompts, then testing and refining until it works.
+My own programming skills come mostly from university so far, and I'm working on improving them, especially in Python and SQL.
 
-I'm not trying to "generate and ship" blindly. I'm learning how to use AI the right way: clear requirements, small steps and iteration. I work with **AI coding tools in VS Code**, and I'm actively studying **prompt engineering** to do it more deliberately. Alongside that, I'm building my own programming fundamentals in Python and SQL.
+I'm looking for an internship where I can learn from a real team.
 
 ---
 
 ## Skills
 
-* **AI-assisted development:** AI coding tools in VS Code, prompt engineering *(actively learning)*, writing specifications, testing and iterating on AI-generated code
-* **Programming (my own level, still learning):** Python and SQL (basic), JavaScript (basic), Java (university coursework), Git
-* **Used in my projects (built with AI assistance):** React, TypeScript, Vite, Supabase, Firebase, Google Cloud Run, Gemini API, PowerShell, PySide6 (Qt), Playwright, GitHub Actions
+* **My own level (still learning):** Python, SQL and JavaScript basics, Java from university, Git
+* **Working with AI:** describing what I need clearly, testing the result and fixing it. I'm still learning to write better prompts.
+* **Used in my projects (built with AI):** React, TypeScript, Vite, Supabase, Firebase, Google Cloud Run, Gemini API, PowerShell, PySide6 (Qt), Playwright, GitHub Actions
 
 ---
 
