@@ -25,8 +25,8 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Humam-Taibeh/UniNotifier"><img src="assets/uninotifier.jpg" alt="UniNotifier screenshot" width="100%"></a>
 <h3><a href="https://github.com/Humam-Taibeh/UniNotifier">UniNotifier</a></h3>
-<p>Moodle updates, deadlines and grades sent to Slack or Telegram, from your own PC.</p>
-<p><sub>Python · Playwright · Slack / Telegram</sub></p>
+<p>Moodle updates, course files, deadlines, grades and GPA in an app on your phone, served from your own Windows PC.</p>
+<p><sub>Python · Playwright · Web app (PWA)</sub></p>
 <p><a href="https://github.com/Humam-Taibeh/UniNotifier">Code</a></p>
 </td>
 <td width="50%" valign="top">
