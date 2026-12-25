@@ -25,14 +25,14 @@
 <td width="50%" valign="top">
 <a href="https://github.com/Humam-Taibeh/UniNotifier"><img src="assets/uninotifier.jpg" alt="UniNotifier screenshot" width="100%"></a>
 <h3><a href="https://github.com/Humam-Taibeh/UniNotifier">UniNotifier</a></h3>
-<p>Moodle updates, course files, deadlines, grades and GPA in an app on your phone, served from your own Windows PC.</p>
+<p>An app that puts Al-Zaytoonah University students' Moodle updates, course files, deadlines, grades and GPA on their phone. It runs on their own Windows PC.</p>
 <p><sub>Python · Playwright · Web app (PWA)</sub></p>
 <p><a href="https://github.com/Humam-Taibeh/UniNotifier">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Humam-Taibeh/Pulse"><img src="assets/pulse.jpg" alt="Pulse screenshot" width="100%"></a>
 <h3><a href="https://github.com/Humam-Taibeh/Pulse">Pulse</a></h3>
-<p>Beta Windows toolkit for app installs, tweaks and maintenance, with restore points and a dry-run mode. CI runs 1,776 pytest and 442 Pester tests.</p>
+<p>Beta Windows toolkit for app installs, tweaks and maintenance, with restore points and a dry-run mode. Covered by automated tests.</p>
 <p><sub>PowerShell · Python · PySide6</sub></p>
 <p><a href="https://github.com/Humam-Taibeh/Pulse">Code</a> · <a href="https://github.com/Humam-Taibeh/Pulse/releases/latest">Download</a></p>
 </td>
